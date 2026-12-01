@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#060a14" />
+  <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Touqeer Raza" />
@@ -364,9 +365,7 @@
       will-change: transform;
     }
 
-    /* =====================================================================
-       1. CINEMATIC GPU HERO STAGE
-       ===================================================================== */
+    /* 1. Cinematic GPU Hero Stage */
     .hero {
       position: relative;
       background: radial-gradient(circle at 80% 18%, rgba(242, 100, 25, 0.24), transparent 46%),
@@ -387,7 +386,6 @@
       opacity: 0.9;
     }
 
-    /* Architectural Devanagari Watermark Behind Portrait */
     .hero-watermark {
       position: absolute;
       right: -2%;
@@ -551,7 +549,7 @@
     .hero-social-link:hover { color: var(--saffron-400); }
     .hero-social-link svg { width: 15px; height: 15px; flex-shrink: 0; }
 
-    /* Spatial 3D Tilt Portrait Stage with Specular Sheen */
+    /* Spatial 3D Tilt Portrait Stage */
     .portrait-stage {
       perspective: 1100px;
       max-width: 396px;
@@ -686,14 +684,8 @@
       margin-bottom: 2.25rem;
     }
 
-    /* =====================================================================
-       FOUR PILLARS INTERACTIVE CHAPTER SHOWCASE
-       ===================================================================== */
-    .pillars-grid {
-      display: grid;
-      gap: 1.1rem;
-      margin-top: 2rem;
-    }
+    /* Four Pillars */
+    .pillars-grid { display: grid; gap: 1.1rem; margin-top: 2rem; }
     .pillar-card {
       position: relative;
       background: #fff;
@@ -720,27 +712,11 @@
       line-height: 1;
       margin-bottom: 0.45rem;
     }
-    .pillar-card h3 {
-      margin: 0;
-      font-family: var(--font-serif);
-      font-size: 1.12rem;
-      color: var(--navy-900);
-    }
-    .pillar-card p {
-      margin: 0.5rem 0 0;
-      font-size: 0.86rem;
-      color: var(--ink-500);
-      line-height: 1.55;
-    }
+    .pillar-card h3 { margin: 0; font-family: var(--font-serif); font-size: 1.12rem; color: var(--navy-900); }
+    .pillar-card p { margin: 0.5rem 0 0; font-size: 0.86rem; color: var(--ink-500); line-height: 1.55; }
 
-    /* =====================================================================
-       INTERACTIVE CHHATTISGARH & BASTAR EXPEDITION MAP
-       ===================================================================== */
-    .expedition-grid {
-      display: grid;
-      gap: 1.75rem;
-      align-items: stretch;
-    }
+    /* Interactive Expedition Maps */
+    .expedition-grid { display: grid; gap: 1.75rem; align-items: stretch; }
     .map-stage {
       position: relative;
       background: radial-gradient(circle at 50% 45%, rgba(20, 35, 62, 0.9), rgba(4, 7, 15, 0.98));
@@ -763,11 +739,7 @@
       padding-bottom: 0.85rem;
       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
-    .map-telemetry {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
+    .map-telemetry { display: flex; flex-wrap: wrap; gap: 0.5rem; }
     .tele-chip {
       background: rgba(242, 100, 25, 0.16);
       border: 1px solid rgba(242, 100, 25, 0.38);
@@ -778,19 +750,8 @@
       border-radius: 999px;
       letter-spacing: 0.04em;
     }
-    .map-svg-wrap {
-      position: relative;
-      width: 100%;
-      max-height: 440px;
-      display: grid;
-      place-items: center;
-    }
-    .map-svg {
-      width: 100%;
-      max-width: 440px;
-      height: auto;
-      overflow: visible;
-    }
+    .map-svg-wrap { position: relative; width: 100%; max-height: 440px; display: grid; place-items: center; }
+    .map-svg { width: 100%; max-width: 440px; height: auto; overflow: visible; }
     .route-glow {
       fill: none;
       stroke: #f26419;
@@ -800,72 +761,14 @@
       filter: drop-shadow(0 0 8px rgba(242, 100, 25, 0.85));
       transition: stroke-dashoffset 1.3s var(--ease-out);
     }
-    .route-base {
-      fill: none;
-      stroke: rgba(255, 255, 255, 0.18);
-      stroke-width: 2;
-      stroke-dasharray: 5 5;
-    }
+    .route-base { fill: none; stroke: rgba(255, 255, 255, 0.18); stroke-width: 2; stroke-dasharray: 5 5; }
     .wp-node { cursor: pointer; }
-    .wp-dot {
-      fill: #08101f;
-      stroke: #fb923c;
-      stroke-width: 2.5;
-      transition: r 0.22s ease, fill 0.22s ease;
-    }
-    .wp-node.is-active .wp-dot, .wp-node:hover .wp-dot {
-      fill: #f26419;
-      stroke: #ffffff;
-    }
-    .wp-label {
-      fill: #e2e8f0;
-      font-size: 11px;
-      font-weight: 700;
-      font-family: var(--font-sans);
-    }
+    .wp-dot { fill: #08101f; stroke: #fb923c; stroke-width: 2.5; transition: r 0.22s ease, fill 0.22s ease; }
+    .wp-node.is-active .wp-dot, .wp-node:hover .wp-dot { fill: #f26419; stroke: #ffffff; }
+    .wp-label { fill: #e2e8f0; font-size: 11px; font-weight: 700; font-family: var(--font-sans); }
     .wp-node.is-active .wp-label { fill: #fde68a; }
 
-    .expedition-info {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 1.1rem;
-    }
-    .mission-tabs {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.6rem;
-    }
-    .mission-tab {
-      text-align: left;
-      padding: 0.9rem 1rem;
-      border-radius: 14px;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      background: rgba(255, 255, 255, 0.05);
-      color: #cbd5e1;
-      cursor: pointer;
-      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-    }
-    .mission-tab.is-active {
-      background: linear-gradient(135deg, rgba(217, 78, 15, 0.25), rgba(212, 164, 65, 0.12));
-      border-color: var(--saffron-500);
-      color: #fff;
-    }
-    .mission-tab-date {
-      display: block;
-      font-size: 0.67rem;
-      font-weight: 800;
-      color: var(--saffron-400);
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-    .mission-tab-title {
-      display: block;
-      margin-top: 0.2rem;
-      font-size: 0.88rem;
-      font-weight: 800;
-    }
-
+    .expedition-info { display: flex; flex-direction: column; justify-content: space-between; gap: 1.1rem; }
     .waypoint-detail-card {
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid rgba(255, 255, 255, 0.14);
@@ -873,24 +776,9 @@
       border-radius: var(--radius-md);
       padding: 1.35rem 1.4rem;
     }
-    .waypoint-detail-card h3 {
-      margin: 0.3rem 0 0;
-      font-family: var(--font-serif);
-      font-size: 1.25rem;
-      color: #fff;
-    }
-    .waypoint-detail-card p {
-      margin: 0.6rem 0 0;
-      font-size: 0.9rem;
-      color: #cbd5e1;
-      line-height: 1.6;
-    }
-    .waypoint-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-      margin-top: 1rem;
-    }
+    .waypoint-detail-card h3 { margin: 0.3rem 0 0; font-family: var(--font-serif); font-size: 1.25rem; color: #fff; }
+    .waypoint-detail-card p { margin: 0.6rem 0 0; font-size: 0.9rem; color: #cbd5e1; line-height: 1.6; }
+    .waypoint-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 1rem; }
     .wp-pill {
       border: 1px solid rgba(255, 255, 255, 0.16);
       background: rgba(255, 255, 255, 0.06);
@@ -902,13 +790,9 @@
       cursor: pointer;
       transition: background 0.2s ease, border-color 0.2s ease;
     }
-    .wp-pill.is-active, .wp-pill:hover {
-      background: var(--saffron-600);
-      border-color: var(--saffron-500);
-      color: #fff;
-    }
+    .wp-pill.is-active, .wp-pill:hover { background: var(--saffron-600); border-color: var(--saffron-500); color: #fff; }
 
-    /* Biography & Featured National Press Profile */
+    /* Biography & Featured Press */
     .bio-grid { display: grid; gap: 2.25rem; align-items: start; }
     .bio-article p { margin: 0 0 1.05rem; font-size: 0.98rem; color: var(--ink-700); }
     .bio-article h3 { margin: 1.35rem 0 0.45rem; font-size: 1.08rem; font-weight: 800; color: var(--navy-900); }
@@ -961,14 +845,7 @@
       border-bottom: 4px solid var(--saffron-500);
       box-shadow: var(--shadow-md);
     }
-    .quote-text {
-      margin: 0;
-      font-family: var(--font-hindi);
-      font-size: 1.08rem;
-      font-weight: 700;
-      color: #fdba74;
-      line-height: 1.62;
-    }
+    .quote-text { margin: 0; font-family: var(--font-hindi); font-size: 1.08rem; font-weight: 700; color: #fdba74; line-height: 1.62; }
     .quote-source { margin: 0.7rem 0 0; font-size: 0.76rem; color: #cbd5e1; }
 
     .press-feature-card {
@@ -982,19 +859,13 @@
       flex-direction: column;
       gap: 0.55rem;
     }
-    .press-feature-tag {
-      font-size: 0.67rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--emerald-700);
-    }
+    .press-feature-tag { font-size: 0.67rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--emerald-700); }
     .press-feature-card h4 { margin: 0; font-family: var(--font-serif); font-size: 1.02rem; color: var(--navy-900); line-height: 1.35; }
     .press-feature-card p { margin: 0; font-size: 0.81rem; color: var(--ink-500); }
     .press-feature-link { margin-top: 0.25rem; font-size: 0.8rem; font-weight: 700; color: var(--saffron-700); display: inline-flex; align-items: center; gap: 0.3rem; }
     .press-feature-link:hover { text-decoration: underline; }
 
-    /* Tabs & Filter Controls */
+    /* Tabs & Positions */
     .tab-group {
       display: inline-flex;
       flex-wrap: wrap;
@@ -1017,15 +888,9 @@
     }
     .tab-btn.is-active { background: var(--navy-900); color: #fff; box-shadow: var(--shadow-xs); }
 
-    /* Positions Grid */
     .grid-2 { display: grid; gap: 1.25rem; }
     .grid-3 { display: grid; gap: 1.25rem; }
-    .role-card {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: var(--radius-md);
-      padding: 1.45rem;
-    }
+    .role-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 1.45rem; }
     .role-badge { font-size: 0.67rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--saffron-700); }
     .role-card h3 { margin: 0.3rem 0 0; font-family: var(--font-serif); font-size: 1.22rem; color: var(--navy-900); }
     .role-card h4 { margin: 0.25rem 0 0; font-size: 0.98rem; font-weight: 800; color: var(--navy-900); }
@@ -1087,14 +952,7 @@
     .leader-role { margin: 0.25rem 0 0; font-size: 0.79rem; color: var(--ink-500); line-height: 1.46; }
 
     /* TV Debates */
-    .debate-controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.9rem;
-      margin-bottom: 1.75rem;
-    }
+    .debate-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.9rem; margin-bottom: 1.75rem; }
     .filter-row { display: flex; flex-wrap: wrap; gap: 0.45rem; }
     .filter-pill {
       border: 1px solid rgba(255, 255, 255, 0.16);
@@ -1204,12 +1062,7 @@
       gap: 0.85rem;
       min-width: 0;
     }
-    .social-col > div:first-child {
-      min-width: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-    }
+    .social-col > div:first-child { min-width: 0; display: flex; flex-direction: column; gap: 0.75rem; }
     .social-col-head {
       display: flex;
       align-items: center;
@@ -1402,14 +1255,12 @@
       display: grid;
       place-items: center;
       padding: 0.85rem;
+      overflow-y: auto;
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.24s ease;
     }
     .modal-backdrop.open { opacity: 1; pointer-events: auto; }
-    .modal-backdrop {
-      overflow-y: auto;
-    }
     .modal-panel {
       width: 100%;
       max-width: 720px;
@@ -1449,15 +1300,7 @@
     .video-ext-link:hover { background: var(--saffron-600); color: #fff; }
     .video-close-inline { width: 34px; height: 34px; border-radius: 999px; border: 0; background: rgba(255, 255, 255, 0.1); color: #fff; font-weight: 800; cursor: pointer; }
     .video-close-inline:hover { background: var(--saffron-600); }
-    .video-frame-wrap {
-      position: relative;
-      width: 100%;
-      max-width: 640px;
-      margin: 0 auto;
-      aspect-ratio: 16 / 9;
-      max-height: 54dvh;
-      background: #000;
-    }
+    .video-frame-wrap { position: relative; width: 100%; max-width: 640px; margin: 0 auto; aspect-ratio: 16 / 9; max-height: 54dvh; background: #000; }
     .video-frame-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
     .video-modal-foot { display: flex; align-items: center; justify-content: space-between; padding: 0.7rem 1.1rem; border-top: 1px solid rgba(255, 255, 255, 0.1); font-size: 0.76rem; color: #cbd5e1; }
     .video-step-btn { border: 1px solid rgba(255, 255, 255, 0.18); background: rgba(255, 255, 255, 0.07); color: #fff; padding: 0.36rem 0.72rem; border-radius: 8px; font-size: 0.74rem; font-weight: 700; cursor: pointer; }
@@ -1479,7 +1322,6 @@
       .leader-card:hover .leader-media-fg { transform: scale(1.03); }
     }
 
-    /* Responsive Breakpoints */
     @media (min-width: 640px) {
       .btn-header-cta { display: inline-flex; }
       .pillars-grid, .gallery-grid, .debates-grid, .grid-2, .form-row-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1611,14 +1453,12 @@
           <button type="button" id="langBtnEn" onclick="setSiteLang('en')">EN</button>
         </div>
 
-        <!-- Subtle Classical Santoor Ambience (On by Default — Homage to Khairagarh B.Mus) -->
         <button type="button" id="tanpuraBtn" class="icon-action-btn is-on" onclick="toggleTanpura()" aria-label="Toggle classical santoor ambience" title="Classical Santoor Ambience (On)">
           <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2z"/>
           </svg>
         </button>
 
-        <!-- Native Share Button -->
         <button type="button" class="icon-action-btn" onclick="sharePortal()" aria-label="Share official portal" title="Share">
           <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"/>
@@ -1709,7 +1549,6 @@
           </div>
         </div>
 
-        <!-- Spatial 3D Portrait Stage -->
         <div class="reveal is-visible delay-1">
           <div class="portrait-stage" id="portraitStage">
             <div class="portrait-wrap" id="portraitTilt">
@@ -1791,7 +1630,7 @@
       </div>
     </section>
 
-    <!-- 2A. BASTAR PEACE RALLY MAP (23–25 MARCH 2017 • 860 KM) -->
+    <!-- 2A. BASTAR PEACE RALLY MAP -->
     <section id="expedition" class="section section-dark">
       <div class="container">
         <div class="reveal" style="margin-bottom:2rem;">
@@ -1847,7 +1686,7 @@
       </div>
     </section>
 
-    <!-- 2B. KHAIRAGARH–MALAIDA COURAGE RALLY MAP (25 MARCH 2018 • 300 KM) -->
+    <!-- 2B. KHAIRAGARH–MALAIDA COURAGE RALLY MAP -->
     <section id="khairagarh-expedition" class="section section-dark" style="border-top:1px solid rgba(255,255,255,0.08);">
       <div class="container">
         <div class="reveal" style="margin-bottom:2rem;">
@@ -2110,7 +1949,7 @@
       </div>
     </section>
 
-    <!-- 6B. Dedicated Classical & Ghazal Singing Section (Khairagarh B.Mus) -->
+    <!-- 6B. Dedicated Classical & Ghazal Singing Section -->
     <section id="vocal-art" class="section" style="border-top:1px solid var(--line);">
       <div class="container">
         <div class="reveal" style="margin-bottom:1.75rem;">
